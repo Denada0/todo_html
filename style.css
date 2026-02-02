@@ -48,7 +48,7 @@ h1 {
 
 #addButton {
     padding: 12px 24px;
-    background-color: #4CAF50;
+    background-color: #6A0DAD;
     color: white;
     border: none;
     border-radius: 4px;
@@ -58,7 +58,7 @@ h1 {
 }
 
 #addButton:hover {
-    background-color: #45a049;
+    background-color: #5b0b9a;
 }
 
 .filter-container {
